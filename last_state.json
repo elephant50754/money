@@ -3,7 +3,7 @@
   "NKE": {
     "name": "Nike Inc",
     "status": "重倉",
-    "price": "34.74",
+    "price": "34.19",
     "buy": "40.00",
     "sell": "80.00",
     "position": "10",
@@ -14,7 +14,7 @@
   "SOFI": {
     "name": "SoFi Technologies Inc",
     "status": "重倉",
-    "price": "12.94",
+    "price": "12.69",
     "buy": "17.00",
     "sell": "30.00",
     "position": "10",
@@ -25,10 +25,10 @@
   "GOOG": {
     "name": "Alphabet Inc Class C",
     "status": "重倉",
-    "price": "281.75",
+    "price": "283.98",
     "buy": "300.00",
     "sell": "",
-    "position": "15",
+    "position": "15~20",
     "note": "原6%倉位重新買回上調至10%(286~290買2%，275~285買3%)(跟預期的差不多跌到280左右了開始慢慢買回)(NKE轉倉標的之一)",
     "action": "",
     "option": ""
@@ -36,7 +36,7 @@
   "UBER": {
     "name": "Uber Technologies Inc",
     "status": "正式倉",
-    "price": "64.56",
+    "price": "63.86",
     "buy": "70.00",
     "sell": "100+",
     "position": "5",
@@ -47,7 +47,7 @@
   "BULL": {
     "name": "Webull Corp",
     "status": "正式倉",
-    "price": "3.88",
+    "price": "3.81",
     "buy": "5.00",
     "sell": "15.00",
     "position": "3~4",
@@ -58,7 +58,7 @@
   "UPS": {
     "name": "United Parcel Service Inc",
     "status": "正式倉",
-    "price": "119.10",
+    "price": "116.07",
     "buy": "90.00",
     "sell": "115.00",
     "position": "4",
@@ -69,7 +69,7 @@
   "BX": {
     "name": "Blackstone Inc",
     "status": "正式倉",
-    "price": "121.88",
+    "price": "119.55",
     "buy": "120.00",
     "sell": "",
     "position": "4",
@@ -80,7 +80,7 @@
   "KMX": {
     "name": "Carmax Inc",
     "status": "正式倉",
-    "price": "49.60",
+    "price": "49.77",
     "buy": "45.00",
     "sell": "",
     "position": "3",
@@ -91,7 +91,7 @@
   "PFE": {
     "name": "Pfizer Inc",
     "status": "正式倉",
-    "price": "28.86",
+    "price": "28.92",
     "buy": "25.00",
     "sell": "",
     "position": "3",
@@ -102,7 +102,7 @@
   "BA": {
     "name": "Boeing Co",
     "status": "正式倉",
-    "price": "169.49",
+    "price": "164.99",
     "buy": "200.00",
     "sell": "",
     "position": "3",
@@ -113,7 +113,7 @@
   "RC": {
     "name": "Ready Capital Corp",
     "status": "正式倉",
-    "price": "0.53",
+    "price": "4.45",
     "buy": "2.00",
     "sell": "",
     "position": "2",
@@ -124,7 +124,7 @@
   "META": {
     "name": "Meta Platforms Inc",
     "status": "正式倉",
-    "price": "625.70",
+    "price": "650.60",
     "buy": "550.00",
     "sell": "",
     "position": "2",
@@ -135,7 +135,7 @@
   "NFLX": {
     "name": "Netflix Inc",
     "status": "正式倉",
-    "price": "57.98",
+    "price": "58.98",
     "buy": "70.00",
     "sell": "",
     "position": "2",
@@ -146,7 +146,7 @@
   "SFM": {
     "name": "Sprouts Farmers Market Inc",
     "status": "正式倉",
-    "price": "51.48",
+    "price": "51.69",
     "buy": "65.00",
     "sell": "90.00",
     "position": "2",
@@ -157,7 +157,7 @@
   "INTC": {
     "name": "Intel Corp",
     "status": "正式倉",
-    "price": "58.51",
+    "price": "55.64",
     "buy": "50.00",
     "sell": "100.00",
     "position": "3",
@@ -168,7 +168,7 @@
   "WYNN": {
     "name": "Wynn Resorts Ltd",
     "status": "正式倉",
-    "price": "82.85",
+    "price": "83.33",
     "buy": "80.00",
     "sell": "",
     "position": "0.5",
@@ -179,18 +179,18 @@
   "NVDA": {
     "name": "NVIDIA Corp",
     "status": "正式倉",
-    "price": "138.81",
+    "price": "130.87",
     "buy": "",
     "sell": "",
     "position": "3",
-    "note": "(150~159現金夠的話可以重新買回一些)支持一下老黃，NVDA應該是明年上漲動能的最大因素之一(重新買回0.25%)",
+    "note": "",
     "action": "",
     "option": ""
   },
   "TSM": {
     "name": "Taiwan Semicndctr Mnufctrng Co Ltd",
     "status": "正式倉",
-    "price": "358.41",
+    "price": "340.80",
     "buy": "320.00",
     "sell": "",
     "position": "0.5",
@@ -201,7 +201,7 @@
   "MRVL": {
     "name": "Marvell Technology Inc",
     "status": "觀察倉",
-    "price": "151.91",
+    "price": "146.71",
     "buy": "105.00",
     "sell": "",
     "position": "",
@@ -212,7 +212,7 @@
   "AVGO": {
     "name": "Broadcom Inc",
     "status": "正式倉",
-    "price": "317.18",
+    "price": "310.22",
     "buy": "300.00",
     "sell": "400.00",
     "position": "3",
@@ -223,7 +223,7 @@
   "SOXX": {
     "name": "iShares Semiconductor ETF",
     "status": "",
-    "price": "137.60",
+    "price": "131.86",
     "buy": "130.00",
     "sell": "",
     "position": "",
@@ -234,7 +234,7 @@
   "ORCL": {
     "name": "Oracle Corp",
     "status": "",
-    "price": "97.52",
+    "price": "94.80",
     "buy": "100.00",
     "sell": "",
     "position": "1",
@@ -245,7 +245,7 @@
   "WMT": {
     "name": "Walmart Inc",
     "status": "正式倉",
-    "price": "126.76",
+    "price": "125.72",
     "buy": "100.00",
     "sell": "",
     "position": "",
@@ -256,7 +256,7 @@
   "MCD": {
     "name": "McDonald's Corp",
     "status": "觀察倉",
-    "price": "284.64",
+    "price": "284.07",
     "buy": "220.00",
     "sell": "",
     "position": "",
@@ -267,7 +267,7 @@
   "PG": {
     "name": "Procter & Gamble Co",
     "status": "觀察倉",
-    "price": "175.88",
+    "price": "176.77",
     "buy": "145.00",
     "sell": "",
     "position": "0.1",
